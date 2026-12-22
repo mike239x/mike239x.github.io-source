@@ -23,6 +23,6 @@ jobs:
         uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 #v4.1.0
         with:
           github_token: ${{ secrets.DEPLOY_TOKEN }}
-          publish_branch: main
+          publish_branch: gh-pages # it doesn't want to push directly to main for some unknown reason
           publish_dir: ./public
           force_orphan: true
